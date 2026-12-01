@@ -3,7 +3,7 @@
  * Keep secrets OUT of this file. Everything here is visible to anyone who opens the site.
  */
 const CONFIG = {
-  SCRIPT_URL: "https://script.google.com/macros/s/AKfycbw0g5YuefH5Jv1nGLX6eNniUw6tss7ksl8NQVg1toHhQTPJShD9xMDJgpzUgOBvJZQL/exec",
+  SCRIPT_URL: "https://script.google.com/macros/s/AKfycbxVgXF-ADOdfPelhSe8BWXpRAXd3xjuVqrc8mhv73ctuHhyeEMVUycqwi_7cHxvnCvaPg/exec",
 
   APP: {
     NAME: "Time Slot Scheduler",
